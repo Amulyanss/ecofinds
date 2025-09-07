@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EcoFinds - Sustainable Marketplace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="container site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="logo"><strong>EcoFinds</strong></a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="login.html" data-require-logout>Login</a>
+      <a href="signup.html" data-require-logout>Sign Up</a>
+      <a href="add-product.html" data-require-login>Add Product</a>
+      <a href="cart.html" data-require-login>Cart</a>
+      <a href="dashboard.html" data-require-login>Dashboard</a>
+      <button id="logoutBtn" data-require-login class="btn btn-ghost">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <h1>Buy. Sell. Reuse. Sustain.</h1>
+      <p>EcoFinds helps you find great second-hand items and give things a second life.</p>
+      <div style="margin-top:1rem">
+        <a class="btn btn-primary" href="#feed">Start Exploring</a>
+        <a class="btn btn-ghost" href="add-product.html">List an item</a>
+      </div>
+    </section>
+
+    <section id="feed" class="feed">
+      <div class="section-head container">
+        <h2>Featured Products</h2>
+        <div class="search-inline">
+          <input id="homeSearch" type="text" placeholder="Search products...">
+          <select id="homeCategory">
+            <option>All</option><option>Home</option><option>Furniture</option><option>Music</option><option>Sports</option><option>Kids</option><option>Kitchen</option><option>Accessories</option>
+          </select>
+          <button id="homeFilterBtn" class="btn">Filter</button>
+        </div>
+      </div>
+      <div class="products container" id="productsGrid">
+        <!-- products injected by JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© 2025 EcoFinds. Built for sustainability 🌱</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

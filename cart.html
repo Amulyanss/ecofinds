@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cart - EcoFinds</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="container site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="logo"><strong>EcoFinds</strong></a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="login.html" data-require-logout>Login</a>
+      <a href="signup.html" data-require-logout>Sign Up</a>
+      <a href="add-product.html" data-require-login>Add Product</a>
+      <a href="cart.html" data-require-login>Cart</a>
+      <a href="dashboard.html" data-require-login>Dashboard</a>
+      <button id="logoutBtn" data-require-login class="btn btn-ghost">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="cartRoot"></div>
+  </main>
+
+<footer class="site-footer container"><p>© 2025 EcoFinds</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
